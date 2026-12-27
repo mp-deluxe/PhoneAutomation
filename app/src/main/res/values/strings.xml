@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Lade-Bluetooth</string>
+    <string name="app_name">Phone-Automation</string>
     <string name="switch_enabled">Beim kabellosen Laden verbinden</string>
     <string name="device_header">Zielgerät (gekoppelte Geräte)</string>
     <string name="no_devices">Keine gekoppelten Geräte gefunden. Ist Bluetooth eingeschaltet?</string>
