@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lade-Bluetooth</string>
+    <string name="switch_enabled">Beim kabellosen Laden verbinden</string>
+    <string name="device_header">Zielgerät (gekoppelte Geräte)</string>
+    <string name="no_devices">Keine gekoppelten Geräte gefunden. Ist Bluetooth eingeschaltet?</string>
+    <string name="button_connect_now">Jetzt verbinden (Test)</string>
+    <string name="button_permission">Bluetooth-Berechtigung erteilen</string>
+    <string name="select_device_first">Bitte zuerst ein Zielgerät auswählen</string>
+    <string name="status_none">Noch keine Verbindung ausgelöst</string>
+    <string name="status_format">%1$s: %2$s</string>
+    <string name="channel_name">Ladeüberwachung</string>
+    <string name="notification_text">Wartet auf kabelloses Laden</string>
+    <string name="status_waiting">Kabelloses Laden erkannt, verbinde in 5 s</string>
+    <string name="status_cancelled">Laden beendet, Verbindung abgebrochen</string>
+    <string name="status_connecting">Verbinde mit %1$s …</string>
+    <string name="status_connected">Verbunden mit %1$s</string>
+    <string name="status_already_connected">%1$s ist bereits verbunden</string>
+    <string name="status_timeout">%1$s hat nicht geantwortet</string>
+    <string name="status_rejected">Android hat die Verbindung zu %1$s abgelehnt (unterstützt das Gerät Medienton?)</string>
+    <string name="status_error">Verbindung nicht möglich: %1$s</string>
+    <string name="status_bluetooth_off">Bluetooth ist ausgeschaltet</string>
+    <string name="status_no_permission">Bluetooth-Berechtigung fehlt</string>
+    <string name="status_no_device">Kein Zielgerät ausgewählt</string>
+</resources>
